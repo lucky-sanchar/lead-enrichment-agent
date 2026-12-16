@@ -27,7 +27,7 @@ RETRYABLE_ERRORS = (
 )
 
 
-def extract_lead_profile(domain: str, cleaned_text: str) -> LeadProfile:
+def extract_lead_profile(domain: str, cleaned_text: str) -> tuple[LeadProfile, dict]:
     """Extract a structured LeadProfile from cleaned website text using Groq."""
     api_key = os.getenv("GROQ_API_KEY")
     if not api_key or api_key == "your_key_here":
@@ -59,7 +59,7 @@ def extract_lead_profile(domain: str, cleaned_text: str) -> LeadProfile:
     user_prompt = f"Domain: {domain}\n\nWebsite Text:\n{cleaned_text}"
 
     last_error: Exception | None = None
-
+    input_tokens = output_tokens = 0
     for attempt in range(1, MAX_RETRIES + 1):
         try:
             completion = client.chat.completions.create(
@@ -71,8 +71,11 @@ def extract_lead_profile(domain: str, cleaned_text: str) -> LeadProfile:
                 response_format={"type": "json_object"},
                 temperature=0.1,
             )
+            input_tokens += completion.usage.prompt_tokens
+            output_tokens += completion.usage.completion_tokens
             raw_json = completion.choices[0].message.content
-            return LeadProfile.model_validate_json(raw_json)
+            usage = {"input_tokens": input_tokens, "output_tokens": output_tokens}
+            return LeadProfile.model_validate_json(raw_json), usage
         except RETRYABLE_ERRORS as exc:
             last_error = exc
             if attempt < MAX_RETRIES:

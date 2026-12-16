@@ -14,6 +14,9 @@ class TeamMember(BaseModel):
         default=None,
         description="LinkedIn profile URL if explicitly found on the site, otherwise null.",
     )
+    linkedin_source: Optional[str] = Field(
+        default=None, description="Set by the system. Always null."
+    )
 
 
 class LeadProfile(BaseModel):

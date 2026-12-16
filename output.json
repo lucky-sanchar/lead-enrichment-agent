@@ -2,58 +2,81 @@
   {
     "domain": "postman.com",
     "company_overview": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.",
-    "target_audience_icp": "Developers, engineering teams, and enterprises that need to design, test, secure, and manage APIs across the full API lifecycle.",
+    "target_audience_icp": "Developers, engineering teams, and organizations that build, test, manage, and secure APIs—including AI agents and enterprise customers.",
     "contact_points": [
       "info@postman.com",
-      "info-jp@postman.com",
       "help@postman.com",
+      "info-jp@postman.com",
       "accommodations@postman.com"
     ],
     "key_leadership": [
       {
         "name": "Abhinav Asthana",
         "role": "CEO & Co‑Founder",
-        "linkedin_url": "https://www.linkedin.com/in/abhinavasthana"
+        "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+        "linkedin_source": "website"
       },
       {
         "name": "Ankit Sobti",
         "role": "Co‑Founder",
-        "linkedin_url": "https://www.linkedin.com/in/ankit-sobti"
+        "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+        "linkedin_source": "website"
       },
       {
         "name": "Abhijit Kane",
         "role": "Co‑Founder",
-        "linkedin_url": "https://in.linkedin.com/in/abhijitkane"
+        "linkedin_url": "https://in.linkedin.com/in/abhijitkane",
+        "linkedin_source": "website"
       }
     ],
     "data_confidence_score": 0.95
   },
   {
     "domain": "supabase.com",
-    "company_overview": "Supabase provides an open-source Postgres‑based development platform that offers a full database, authentication, realtime, storage, edge functions and vector search as a unified backend. It enables developers to build, scale, and ship applications quickly without managing infrastructure.",
+    "company_overview": "Supabase provides an open‑source Postgres‑based development platform that offers a full database, authentication, storage, realtime, edge functions and other backend services as a unified API. It enables developers to build, scale, and manage applications without managing infrastructure.",
     "target_audience_icp": "Developers and product teams building web, mobile, or AI applications who need a scalable, open‑source backend and want to avoid managing servers.",
     "contact_points": [
+      "abuse@supabase.com",
+      "help-events@supabase.com",
       "legal@supabase.com",
       "privacy@supabase.com",
-      "abuse@supabase.com",
-      "security@supabase.com",
-      "help-events@supabase.com"
+      "security@supabase.com"
     ],
     "key_leadership": [
       {
         "name": "Tracy Lane",
         "role": "General Counsel",
-        "linkedin_url": null
+        "linkedin_url": null,
+        "linkedin_source": null
+      },
+      {
+        "name": "Paul Copplestone",
+        "role": "Founder",
+        "linkedin_url": "https://www.linkedin.com/in/paulcopplestone",
+        "linkedin_source": "web_search"
+      },
+      {
+        "name": "Ant Wilson",
+        "role": "Founder",
+        "linkedin_url": "https://uk.linkedin.com/in/ant-wilson-46179937",
+        "linkedin_source": "web_search"
       }
     ],
     "data_confidence_score": 0.8
   },
   {
     "domain": "vapi.ai",
-    "company_overview": "Vapi provides a platform for building, deploying, and managing advanced voice AI agents, offering orchestration, real‑time monitoring, and enterprise‑grade configurability. It enables enterprises and developers to create voice agents for use cases such as customer support, lead qualification, and appointment scheduling with scalable infrastructure and compliance features.",
-    "target_audience_icp": "Enterprises and developer teams building voice AI agents, especially large organizations (e.g., Fortune 100) and SaaS builders needing scalable, compliant voice solutions.",
+    "company_overview": "Vapi provides a platform for building, deploying, and managing advanced voice AI agents that handle tasks such as customer support, lead qualification, and appointment scheduling. The platform offers enterprise‑grade features like real‑time monitoring, scalability, compliance, and seamless telephony integration.",
+    "target_audience_icp": "Enterprises and developer teams building voice‑based AI applications, including customer support, sales, and other conversational use cases.",
     "contact_points": [],
-    "key_leadership": [],
+    "key_leadership": [
+      {
+        "name": "Jordan D",
+        "role": "Founder",
+        "linkedin_url": "https://www.linkedin.com/in/jordandearsley",
+        "linkedin_source": "web_search"
+      }
+    ],
     "data_confidence_score": 0.4
   }
 ]
