@@ -1,0 +1,5 @@
+playwright==1.66.0
+beautifulsoup4==4.15.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+groq==1.7.0
