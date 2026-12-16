@@ -60,7 +60,7 @@ lead_enrichment_agent/
 ## Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/lucky-sanchar/lead-enrichment-agent.git
 cd lead_enrichment_agent
 
 python -m venv .venv
