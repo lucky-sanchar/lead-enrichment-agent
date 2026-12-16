@@ -82,10 +82,17 @@ GROQ_API_KEY=your_groq_api_key_here
 ## Usage
 
 ```bash
+# Run the three assignment targets (default)
 python main.py
+
+# Run on any list of domains
+python main.py stripe.com notion.so
+
+# Choose a custom output file
+python main.py postman.com -o my_output.json
 ```
 
-The agent crawls each target domain, extracts and verifies a lead profile, and writes `output.json`. Edit `TARGET_URLS` in `main.py` to enrich other companies.
+For each domain the agent crawls the site, extracts and verifies a lead profile, and writes all profiles to `output.json`.
 
 ## Output Schema
 
